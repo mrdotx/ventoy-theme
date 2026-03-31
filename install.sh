@@ -3,14 +3,14 @@
 # path:   /home/klassiker/.local/share/repos/ventoy-theme/install.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/ventoy-theme
-# date:   2026-02-17T05:57:51+0100
+# date:   2026-03-31T05:32:25+0200
 
 # auth can be something like sudo -A, doas -- or nothing,
 # depending on configuration requirements
 auth="${EXEC_AS_USER:-sudo}"
 label="Ventoy"
 
-# color variables for interactive shell
+# color variables for the interactive shell
 tty -s \
     && reset="\033[0m" \
     && bold="\033[1m" \
