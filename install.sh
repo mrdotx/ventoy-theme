@@ -3,7 +3,7 @@
 # path:   /home/klassiker/.local/share/repos/ventoy-theme/install.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/ventoy-theme
-# date:   2026-04-10T05:50:55+0200
+# date:   2026-04-25T05:14:51+0200
 
 # auth can be something like sudo -A, doas -- or nothing,
 # depending on configuration requirements
@@ -20,7 +20,7 @@ tty -s \
 # mount the ventoy partition
 [ -h "/dev/disk/by-label/$label" ] \
     && mnt="/mnt/$label" \
-    && printf "%b%b::%b %bcreate and mount ventoy folder%b %b%s%b\n" \
+    && printf "%b%b::%b %bcreate and mount ventoy directory%b %b%s%b\n" \
         "$bold" "$blue" "$reset" "$bold" "$reset" \
         "$cyan" "$mnt" "$reset" \
     && $auth mkdir --parents "$mnt" \
@@ -37,9 +37,9 @@ tty -s \
     && ! [ -d "$mnt/ventoy" ] \
     && cp --recursive "ventoy" "$mnt/ventoy"
 
-# create folder structure for the klassiker theme
+# create directory structure for the klassiker theme
 [ -d "$mnt" ] \
-    && printf "%b%b::%b %bcreate folder structure for klassiker theme in%b %b%s%b\n" \
+    && printf "%b%b::%b %bcreate directory structure for klassiker theme in%b %b%s%b\n" \
         "$bold" "$blue" "$reset" "$bold" "$reset" "$cyan" "$mnt" "$reset" \
     && mkdir --parents \
         "$mnt/data" \
@@ -69,7 +69,7 @@ tty -s \
 
 # unmount the ventoy partition
 [ -d "$mnt" ] \
-    && printf "%b%b::%b %bunmount and delete ventoy folder%b %b%s%b\n" \
+    && printf "%b%b::%b %bunmount and delete ventoy directory%b %b%s%b\n" \
         "$bold" "$blue" "$reset" "$bold" "$reset" \
         "$cyan" "$mnt" "$reset" \
     && $auth umount "$mnt" \
