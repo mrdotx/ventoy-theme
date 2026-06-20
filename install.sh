@@ -1,9 +1,9 @@
 #!/bin/sh
 
-# path:   /home/klassiker/.local/share/repos/ventoy-theme/install.sh
+# path:   /home/klassiker/Projects/repos/ventoy-theme/install.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/ventoy-theme
-# date:   2026-04-25T05:14:51+0200
+# date:   2026-06-20T04:53:12+0200
 
 # auth can be something like sudo -A, doas -- or nothing,
 # depending on configuration requirements
