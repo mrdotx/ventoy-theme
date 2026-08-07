@@ -128,7 +128,7 @@ terminal-border: "0"
     width = "100%"
     height = "25"
 
-    color = "#4185d7"
+    color = "#cccccc"
     align = "center"
     text = "@VTOY_HOTKEY_TIP@"
 }
