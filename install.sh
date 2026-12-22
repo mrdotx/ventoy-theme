@@ -3,7 +3,7 @@
 # path:   /home/klassiker/Projects/repos/ventoy-theme/install.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/ventoy-theme
-# date:   2026-06-20T04:53:12+0200
+# date:   2026-12-22T06:50:54+0100
 
 # auth can be something like sudo -A, doas -- or nothing,
 # depending on configuration requirements
@@ -50,22 +50,6 @@ tty -s \
         "$mnt/isos/rescue" \
         "$mnt/isos/security" \
         "$mnt/isos/windows"
-
-# create a checksum file using a sample iso
-[ -d "$mnt" ] \
-    && ! [ -e "$mnt/ventoy_checksum" ] \
-    && printf "%b%b::%b %bcreate ventoy checksum file in%b %b%s%b\n" \
-        "$bold" "$blue" "$reset" "$bold" "$reset" "$cyan" "$mnt" "$reset" \
-    && printf "%b" \
-        "# diagnostic\n\n" \
-        "# firmware\n\n" \
-        "# linux\n" \
-        "569f7331bbcb882d130035324ab5feb1cd9807ccc9a49aa61102d40121518db6  " \
-        "isos/linux/archlinux-2026.03.01-x86_64.iso\n\n" \
-        "# pentest\n\n" \
-        "# rescue\n\n" \
-        "# security\n\n" \
-        "# windows" > "$mnt/ventoy_checksum"
 
 # unmount the ventoy partition
 [ -d "$mnt" ] \
